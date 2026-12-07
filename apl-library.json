@@ -2,7 +2,7 @@
   "name": "whylogs",
   "package": "whylogs",
   "version": "1.0.0",
-  "title": "مكتبة whylogs — مكتبة whylogs للغة APL للغة APL",
+  "title": "مكتبة whylogs للغة APL",
   "description": "مكتبة whylogs للغة APL. كلمات عربية للغة APL تلف حزمة whylogs.",
   "entry": "whylogs_funcs.py",
   "license": "PSF-2.0",
