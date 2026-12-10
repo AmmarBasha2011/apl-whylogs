@@ -1,20 +1,20 @@
 {
-  "name": "whylogs",
-  "package": "whylogs",
-  "version": "1.0.0",
-  "title": "مكتبة whylogs للغة APL",
-  "description": "مكتبة whylogs للغة APL. كلمات عربية للغة APL تلف حزمة whylogs.",
-  "entry": "whylogs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "whylogs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "whylogs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-whylogs"
+ "name": "whylogs",
+ "package": "whylogs",
+ "version": "1.0.0",
+ "title": "مكتبة whylogs للغة APL",
+ "description": "توصيف خطوط بيانات التعلّم الآلي ومراقبتها بأسماء عربية: الملفات والتقارير.",
+ "entry": "whylogs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "whylogs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "whylogs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-whylogs"
 }
